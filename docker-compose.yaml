@@ -1,0 +1,7 @@
+services:
+  repro:
+    build:
+      context: .
+      args:
+        PLAYWRIGHT_VERSION: ${PLAYWRIGHT_VERSION:-1.65.2}
+        BASE_IMAGE: ${BASE_IMAGE:-ghcr.io/actions/actions-runner:2.338.0}
